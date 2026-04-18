@@ -9,6 +9,7 @@ const Footer = () => {
         <div className='flex justify-center items-center lg:mr-8'>
             <p className='p-4 lg:p-6 text-[#EEE5FFBD] outfit  text-sm lg:text-lg'>Documentation</p>
             <p className='p-4 lg:p-6 text-[#EEE5FFBD] outfit text-sm lg:text-lg'>Support</p>
+            <p className='p-4 lg:p-6 text-[#EEE5FFBD] outfit text-sm lg:text-lg'> &copy; Developed by Husen</p>
         </div>
     </footer>
   )
